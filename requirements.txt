@@ -1,0 +1,10 @@
+Flask==3.1.2
+flask-cors==6.0.1
+flask-restx==1.3.0
+SQLAlchemy==2.0.43
+requests==2.31.0
+uvicorn==0.22.0
+python-dotenv==1.2.1
+
+# Optional but useful when deploying with Gunicorn/ASGI
+gunicorn==23.0.0
